@@ -1,0 +1,43 @@
+# Data files (too large for git)
+*.parquet
+lancedb/
+
+# Batch processing artifacts
+batches_100k/
+batch_jsonl_2500/
+results/
+patent_abstracts/
+
+# Archive directories
+archive/
+archive_*/
+
+# Temp files
+.tmp/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.eggs/
+*.egg-info/
+.pytest_cache/
+
+# Environment
+.env
+.venv
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
